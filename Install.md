@@ -41,6 +41,19 @@ If you want to use virtual environments to do your work, this is the time to set
 
 #### Step 4: cloning the fanarchive repo
 
+This step assumes you already have git installed, and have a github account set up with SSH or HTTPS authentication, *and* have all of that working with your favorite git client. 
+
+##### With the Command Prompt
+
+- Go to Command Prompt
+- Type `cd CodingDirectoryPath` to change to the directory you usually put coding projects in. Which can be whatever you like, e.g `C:\Users\username\coding`. 
+- Clone the repository:
+	- for SSH, type `git clone git@github.com:quivop/fanarchive.git fanarchive` and hit enter.
+	- for HTTPS, type `git clone https://github.com/quivop/fanarchive.git fanarchive` and hit enter.
+	- Note that you can change `fanarchive` to whatever folder name you want.
+
+##### With other GUI clients
+
 TBD
 
 ### Mac
