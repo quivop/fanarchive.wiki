@@ -59,6 +59,22 @@ This step assumes you already have git installed, and have a github account set 
 
 TBD
 
+#### Step 5: Spin up the archive
+
+If you've got everything installed properly, you should be able to spin up the site using Django's test server, like so:
+
+- Go to Command Prompt
+- Change to the directory you cloned the fanarchive repository into. E.g. if you cloned the repo to the default `Documents` folder for your username, with the default `fanarchive` folder name, you would do something like: `cd C:\Users\username\Documents\fanarchive`.
+- Type: `cd archive` and hit enter.
+- Type: `python manage.py runserver` and hit enter. 
+- The Django test server should end by saying something like:
+```	
+Django version 2.0.3, using settings 'archive.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C. 
+```
+- You can now navigate to [http://127.0.0.1:8000/](http://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
+
 ### Mac
 
 TBD
