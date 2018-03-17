@@ -14,12 +14,15 @@ First, install Python 3.6. If you have a package manager (e.g. Chocolatey) or so
 	- type in `python` and hit enter
 	- python should tell you its version and offer you an interpreter prompt.
 - If Python has not been added to your `PATH`:
-	- find Python on your system
+	- find Python on your system. You may have this on hand already if you've just installed it, or may need to dig through `C:\`. Either way, once you find `python.exe`, note down the path of the folder that program it is in. Examples: `C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\`, `C:\python`, `C:\Program Files (x86)\Python36_64\`, etc. 
 	- add Python to your `PATH` by:
 		- searching the Start menu for `environment variables`
-		- right click on `System Properties`
-		- choose "run as administrator" ?
-		- blah, rest of tutorial
+		- choose "Edit environment variables for your account" under Settings. A window titled "Environment Variables" will pop up.
+		- under "User variables for `username`" look for the variable named PATH
+			- if that variable doesn't exist, click on "New" to make a new variable. For the variable name, enter `PATH`; for the variable value, enter your Python path and click "OK".
+			- if that variable *does* exist, click on "Edit", then click on the "New" button on the screen that comes up, and paste in your Python path.
+		- once you're done editing your path, click "OK" on the Environment Variables window.
+	- try running `python` from the Command Prompt again. You may need to start a new Command Prompt to make sure the settings are loaded.
 
 #### Optional: Virtual Environment
 
