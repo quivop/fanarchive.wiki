@@ -49,7 +49,7 @@ This step assumes you already have git installed, and have a github account set 
 ##### With the Command Prompt
 
 - Go to Command Prompt
-- Type `cd CodingDirectoryPath` to change to the directory you usually put coding projects in. Which can be whatever you like, e.g `C:\Users\username\coding`. 
+- Type `cd C:\CodingDirectoryPath` to change to the directory you usually put coding projects in. Which can be whatever you like, e.g `C:\Users\username\coding`, `C:\projects` or `C:\Users\username\Documents`. 
 - Clone the repository:
 	- for SSH, type `git clone git@github.com:quivop/fanarchive.git fanarchive` and hit enter.
 	- for HTTPS, type `git clone https://github.com/quivop/fanarchive.git fanarchive` and hit enter.
