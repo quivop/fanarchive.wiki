@@ -28,7 +28,7 @@ If you want to use virtual environments to do your work, this is the time to set
 #### Step 2: Install Django
 - To install Django 2.0.3:
 	- Go to Command Prompt
-	- (optional) type in `workon $project_name` and hit enter to start your virtual environment, if needed
+	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
 	- type `pip install django` and hit enter
 	- typing in `pip list` should show that pytz and Django have been installed.
 - To check that Django is correctly installed:
@@ -38,7 +38,7 @@ If you want to use virtual environments to do your work, this is the time to set
 #### Step 3: Install django_jinja
 - To install django_jinja, the django app we use to make Jinja2 templating work:
 	- Go to Command Prompt
-	- (optional) type in `workon $project_name` and hit enter to start your virtual environment, if needed
+	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
 	- type `pip install django_jinja` and hit enter
 	- typing in `pip list` should show that django_jinja, Jinja2 and MarkupSafe have been installed.
 
