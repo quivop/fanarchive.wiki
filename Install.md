@@ -35,12 +35,12 @@ If you want to use virtual environments to do your work, this is the time to set
 	- type `python -m django --version` and hit enter
 	- You should see the version number of Django that you installed.
 
-#### Step 3: Install Jinja
-- To install Jinja 2:
+#### Step 3: Install django_jinja
+- To install django_jinja, the django app we use to make Jinja2 templating work:
 	- Go to Command Prompt
 	- (optional) type in `workon $project_name` and hit enter to start your virtual environment, if needed
-	- type `pip install Jinja2` and hit enter
-	- typing in `pip list` should show that Jinja2 and MarkupSafe have been installed.
+	- type `pip install django_jinja` and hit enter
+	- typing in `pip list` should show that django_jinja, Jinja2 and MarkupSafe have been installed.
 
 #### Step 4: cloning the fanarchive repo
 
