@@ -4,9 +4,20 @@
 
 These are barebones for now, but should be sufficient to get you started.
 
-### Windows
+### Table of contents
 
-#### Step 1: Install Python
+- [Install the archive on Windows](#windows)
+	1. [Installing Python](#win-python) 
+	2. [Installing Django](#win-django)
+	3. [Installing `django_jinja`](#win-django-j)
+	4. [Cloning `fanarchive` from github](#win-git)
+	5. [Spinning up](#win-spin) your local version of the archive
+- [Installing the archive on Mac](#mac)
+- [Installing the archive on Linux](#linux)
+
+### Windows {#windows}
+
+#### Step 1: Install Python {#win-python}
 First, install Python 3.6. If you have a package manager (e.g. Chocolatey) or some certain types of IDEs (e.g. one of the many versions of Visual Studio) installed, or have already previously installed this version of Python, you may be able to skip this step.
 
 - To check if Python is installed properly, and has been added to your `PATH`:
@@ -28,7 +39,7 @@ First, install Python 3.6. If you have a package manager (e.g. Chocolatey) or so
 
 If you want to use virtual environments to do your work, this is the time to set them up. Follow [this tutorial](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/ "Python virtualenv installation on Windows") (omitting the Flask-related stuff) and you should be all set. NB: If you get a permissions error during the process e.g. trying to update pip, you need to run the command prompt as administrator (right-click on icon in start menu > Run as administrator).
 
-#### Step 2: Install Django
+#### Step 2: Install Django {#win-django}
 - To install Django 2.0.3:
 	- Go to Command Prompt
 	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
@@ -38,14 +49,14 @@ If you want to use virtual environments to do your work, this is the time to set
 	- type `python -m django --version` and hit enter
 	- You should see the version number of Django that you installed.
 
-#### Step 3: Install django_jinja
+#### Step 3: Install django_jinja {#win-django-j}
 - To install django_jinja, the django app we use to make Jinja2 templating work:
 	- Go to Command Prompt
 	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
 	- type `pip install django_jinja` and hit enter
 	- typing in `pip list` should show that django_jinja, Jinja2 and MarkupSafe have been installed.
 
-#### Step 4: cloning the fanarchive repo
+#### Step 4: cloning the fanarchive repo {#win-git}
 
 This step assumes you already have git installed, and have a github account set up with SSH or HTTPS authentication, *and* have all of that working with your favorite git client. 
 
@@ -62,7 +73,7 @@ This step assumes you already have git installed, and have a github account set 
 
 TBD
 
-#### Step 5: Spin up the archive
+#### Step 5: Spin up the archive {#win-spin}
 
 If you've got everything installed properly, you should be able to spin up the site using Django's test server, like so:
 
@@ -78,10 +89,18 @@ Quit the server with CONTROL-C.
 ```
 - You can now navigate to [http://127.0.0.1:8000/](http://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
 
-### Mac
+Before you do any testing or make changes to the archive software, you will likely want to make sure your local db is set up properly. To do that, simply:
+
+- Open up Command Prompt again
+- Change to your local clone of the repo
+- `cd archive` and hit enter.
+- `python manage.py migrate` and hit enter. This will run all stored db migrations in `$project_root\archive\fanarchive\migrations\`, as well as elsewhere in the project.
+- `python manage.py loaddata <fixture_name>`, where `<fixture_name>` will be the current path to the current load of test data, which is currently stored in `$project_root\archive\fanarchive\fixtures\`.
+
+### Mac {#mac}
 
 TBD
 
-### Linux
+### Linux {#linux}
 
 TBD
