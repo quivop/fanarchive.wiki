@@ -6,6 +6,13 @@ These are all stored in `$project_root/archive/fanarchive/templates/fanarchive/`
 ### Static files directory
 These include CSS and JS files, and may or may not include site-specific images (those may end up in a separate `media` directory). For now, the path to them is `$project_root/archive/fanarchive/static/fanarchive/`, where, again, `$project_root` is the name of the folder you cloned the repository into.
 
+### Data fixtures directory
+These are all .json files that contain sample data for the archive to work with, including fake works, an admin superuser account, etc. The path to them is `$project_root/archive/fanarchive/fixtures/`, where `$project_root` is the name of the folder you cloned the repository into. The admin user account data is in `initial_admin_data.json`, by the way, if you want to look up their password. The fake works are currently in `fake_works_0.1.json`. 
+
+To manually load the sample data into the db, you'll want to make sure you're in `$project_root/archive/` and do:
+`python manage.py loaddata fanarchive/fixtures/initial_admin_data.json` and
+`python manage.py loaddata fanarchive/fixtures/fake_works_0.1.json`
+
 ## How to branch
 We're following [this branching model][branch model]. So if you want to work on, say, the default favicon for the site, you would first pull down the main repo with:
 
