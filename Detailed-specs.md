@@ -1,3 +1,5 @@
+Google doc with future release planning is [here](https://docs.google.com/document/d/14pjSNuRDa7kcnZXHL0lt2xcjkwJrX5Wh-MY6Uh5PKvs/edit?usp=sharing).
+
 ## 0.1.0 - initial development release
 
 ### 0.1.0 assumptions
