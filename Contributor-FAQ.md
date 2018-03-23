@@ -9,9 +9,14 @@ These include CSS and JS files, and may or may not include site-specific images 
 ### Data fixtures directory
 These are all .json files that contain sample data for the archive to work with, including fake works, an admin superuser account, etc. The path to them is `$project_root/archive/fanarchive/fixtures/`, where `$project_root` is the name of the folder you cloned the repository into. The admin user account data is in `initial_admin_data.json`, by the way, if you want to look up their password. The fake works are currently in `fake_works_0.1.json`. 
 
-To manually load the sample data into the db, you'll want to make sure you're in `$project_root/archive/` and do:
-`python manage.py loaddata fanarchive/fixtures/initial_admin_data.json` and
-`python manage.py loaddata fanarchive/fixtures/fake_works_0.1.json`
+To manually load the sample data into the db, you'll want to make sure you're in `$project_root/archive/` and do, in this order:  
+
+1. `python manage.py loaddata fanarchive/fixtures/initial_admin_data.json`  
+2. `python manage.py loaddata fanarchive/fixtures/fake_works.json`  
+3. `python manage.py loaddata fanarchive/fixtures/fake_work_parts.json`  
+
+Any .json file with the prefix `dump_` will be ignored by git for this project, so feel free to use `python manage.py dumpdata -o dump_filename.json --indent 4 fanarchive.ModelName` to dump out any test works or work parts that you've added. 
+
 
 ## How to branch
 We're following [this branching model][branch model]. So if you want to work on, say, the default favicon for the site, you would first pull down the main repo with:
