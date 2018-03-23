@@ -26,7 +26,7 @@ Or, if you want to use a shortcut:
 
 Another way to do it would be, before you even check out the develop branch, `git checkout -b favicon-dev develop`, which creates a new `favicon-dev` branch based on the `develop` branch and checks it out.
 
-Now, let's say that after much toil and back-breaking work, you decide that the new favicon.ico file in the [static files directory][#static-files-directory] is ready to go, and do a `git add .` and a `git commit` to stage the file and make your first commit to `favicon-dev`. A `git log` should show your commit at the top, and note that that's where your branch starts. What's next is to 
+Now, let's say that after much toil and back-breaking work, you decide that the new favicon.ico file in the [static files directory](#static-files-directory) is ready to go, and do a `git add .` and a `git commit` to stage the file and make your first commit to `favicon-dev`. A `git log` should show your commit at the top, and note that that's where your branch starts. What's next is to 
 
 1. make sure your local branch `favicon-dev` is paired with a remote branch on the `fanarchive` repo, by doing:
 `git remote add favicon-dev git@github.com:quivop/fanarchive.git`
