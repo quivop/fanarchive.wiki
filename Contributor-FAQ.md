@@ -1,12 +1,12 @@
 ## Useful directories
 
-### Template directory (#template_dir)
+### Template directory {#template_dir}
 These are all stored in `$project_root/archive/fanarchive/templates/fanarchive/`, where `$project_root` is the name of the folder you cloned the repository into. That currently defaults to `fanarchive`, by the way, so our files are indeed stored three fanarchives deep.
 
-### Static files directory (#static_files_dir)
+### Static files directory {#static_files_dir}
 These include CSS and JS files, and may or may not include site-specific images (those may end up in a separate `media` directory). For now, the path to them is `$project_root/archive/fanarchive/static/fanarchive/`, where, again, `$project_root` is the name of the folder you cloned the repository into.
 
-## How to branch
+## How to branch {how_to_branch}
 We're following [this branching model][branch model]. So if you want to work on, say, the default favicon for the site, you would first pull down the main repo with:
 
 `git clone git@github.com:quivop/fanarchive.git`
