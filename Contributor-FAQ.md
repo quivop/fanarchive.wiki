@@ -30,8 +30,8 @@ Now, let's say that after much toil and back-breaking work, you decide that the 
 
 1. make sure your local branch `favicon-dev` is paired with a remote branch on the `fanarchive` repo, by doing:
 `git remote add favicon-dev git@github.com:quivop/fanarchive.git`
-2. push your local changes to the remote branch you just made, by doing:
-`git push favicon-dev favicon-dev`
+2. set your newly created remote branch as the local branch's origin, AND push your changes, by doing:
+`git push --set-upstream origin butts`
 
 Then it's back to github.com to [create a new pull request][pull request] for your fabulous changes, where you make sure to request that `favicon-dev` be merged into `develop`, and not into `master`.
 
