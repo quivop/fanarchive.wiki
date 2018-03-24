@@ -38,3 +38,12 @@ Introduces multiple user accounts; user management tools; internationalization; 
 ** Mark what language a work is in
 ** Support linking a translation to the work it is a translation of (cf “inspired by”)
 ** Framework for translating site text
+
+=== 0.3 ===
+''Proposed:''
+** Module management page for site admin to add optional modules
+** Rich text editor
+** Support for non-text works
+*** Multimedia embedding of (externally hosted) images, popular audio and video sites
+*** Identify work type: text, video, audio, images, multimedia
+** Static site pages created by admin (e.g. for rules, TOS, FAQs, walkthroughs, other documentation).
