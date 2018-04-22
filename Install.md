@@ -1,20 +1,20 @@
 
 ## Choose your desired install type:
 
-- [Install fanarchive on Heroku](#Heroku_Install)
-- [Install fanarchive locally](#Local_Install)
-	1. Install Python
-	2. Install Git
-	3. Clone `fanarchive` repo
-	4. Install `fanarchive` dependencies
-	5. Edit environment variables
-	8. Take the archive for a spin with `runserver`
+- [Install fanarchive on Heroku](#heroku-install)
+- [Install fanarchive locally](#local-install)
+	1. [Install Python](#install-python)
+	2. [Install Git](#install-git)
+	3. [Clone `fanarchive` repo](#clone-fanarchive-repo)
+	4. [Install `fanarchive` dependencies](#install-fanarchive-dependencies)
+	5. [Edit environment variables](#edit-environment-variables)
+	8. [Take the archive for a spin with `runserver`](#take-the-archive-for-a-spin)
 
 ### Heroku Install
 
 The fastest way to get `fanarchive` running is to deploy it to Heroku. To do that, click this neat little button:
 
-[button!!](button.com)
+[button TBA!!](button.com)
 
 And either login to heroku so that it can spin up an app for you, or make a new heroku account. Once heroku has built the app and started it up for you, you should be able to navigate to <https://your-app-name.herokuapp.com/> and see the archive's index page pop up.
 
@@ -33,8 +33,7 @@ Then, to properly secure your `fanarchive` install:
 	Need script that will load data? Maybe?? Or maybe just leave the data-fill scripts for dev users
 	-->
 
-The fastest way to get `fanarchive` running locally is to install Python 3.6, clone the repo to a local directory, and use pip to install all needed dependencies.
-
+Click [here](#further-reading) for further reading, or [go back to top](#choose-your-desired-install-type).
 
 ### Local Install
 
@@ -152,7 +151,10 @@ Before you do any testing or make changes to the archive software, you will like
 - `python manage.py loaddata <fixture_name>`, where `<fixture_name>` will be the current path to the current load of test data, which is currently stored in `$project_root\archive\fanarchive\fixtures\`.
 
 
-<!-- ## Further reading
+## Further reading
+
+TBA
+<!-- 
 
 Want to know where the archive templates are, or where to put css/js files? Head to the static files section on the [contributor FAQ]().
 
