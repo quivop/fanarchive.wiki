@@ -40,7 +40,7 @@ Click [here](#further-reading) for further reading, or [go back to top](#choose-
 #### Install Python
 First, install Python 3.6 by following the appropriate tutorial from the Hitchhiker's Guide to Python's [install page](http://docs.python-guide.org/en/latest/starting/installation/). If you have a package manager (e.g. Brew, Chocolatey) or have an IDE installed (e.g. one of the many versions of Visual Studio), or have already previously installed this version of Python, you may be able to skip this step.
 
-For anyone trying to install the archive on a [pythonanywhere](https://pythonanywhere.com) account, you can skip right to cloning the archive to your local account with Git.
+<!-- For anyone trying to install the archive on a [pythonanywhere](https://pythonanywhere.com) account, you can skip right to cloning the archive to your local account with Git. -->
 
 ##### How to check if Python is properly installed
 
