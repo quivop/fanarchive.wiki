@@ -1,93 +1,147 @@
-# fanarchive Installation
 
-## Instructions
+## Choose your desired install type:
 
-These are barebones for now, but should be sufficient to get you started.
+- [Install fanarchive on Heroku](#Heroku_Install)
+- [Install fanarchive locally](#Local_Install)
+	1. Install Python
+	2. Install Git
+	3. Clone `fanarchive` repo
+	4. Install `fanarchive` dependencies
+	5. Edit environment variables
+	8. Take the archive for a spin with `runserver`
 
-### Table of contents
+### Heroku Install
 
-- [Install the archive on Windows](#windows)
-	1. [Installing Python](#win-python) 
-	2. [Installing Django](#win-django)
-	3. [Installing `django_jinja`](#win-django-j)
-	4. [Cloning `fanarchive` from github](#win-git)
-	5. [Spinning up](#win-spin) your local version of the archive
-- [Installing the archive on Mac](#mac)
-- [Installing the archive on Linux](#linux)
+The fastest way to get `fanarchive` running is to deploy it to Heroku. To do that, click this neat little button:
 
-### Windows {#windows}
+[button!!](button.com)
 
-#### Step 1: Install Python {#win-python}
-First, install Python 3.6. If you have a package manager (e.g. Chocolatey) or some certain types of IDEs (e.g. one of the many versions of Visual Studio) installed, or have already previously installed this version of Python, you may be able to skip this step.
+And either login to heroku so that it can spin up an app for you, or make a new heroku account. Once heroku has built the app and started it up for you, you should be able to navigate to <https://your-app-name.herokuapp.com/> and see the archive's index page pop up.
 
-- To check if Python is installed properly, and has been added to your `PATH`:
-	- open Command Prompt (search for 'cmd' or 'command prompt' in the Start menu)
-	- type in `python` and hit enter
-	- python should tell you its version and offer you an interpreter prompt.
-- If Python has not been added to your `PATH`:
-	- find Python on your system. You may have this on hand already if you've just installed it, or may need to dig through `C:\`. Either way, once you find `python.exe`, note down the path of the folder that program it is in. Examples: `C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\`, `C:\python`, `C:\Program Files (x86)\Python36_64\`, etc. 
-	- add Python to your `PATH` by:
-		- searching the Start menu for `environment variables`
-		- choose "Edit environment variables for your account" under Settings. A window titled "Environment Variables" will pop up.
-		- under "User variables for `username`" look for the variable named PATH
-			- if that variable doesn't exist, click on "New" to make a new variable. For the variable name, enter `PATH`; for the variable value, enter your Python path and click "OK".
-			- if that variable *does* exist, click on "Edit", then click on the "New" button on the screen that comes up, and paste in your Python path.
-		- once you're done editing your path, click "OK" on the Environment Variables window.
-	- try running `python` from the Command Prompt again. You may need to start a new Command Prompt to make sure the settings are loaded.
+Then, to properly secure your `fanarchive` install:
 
-#### Optional: Virtual Environment
+1. Go to this [django secret key generator site](https://www.miniwebtool.com/django-secret-key-generator/), and generate a new key.
+2. Copy the new key you just generated.
+3. Go to <https://dashboard.heroku.com/apps/your-app-name/settings>
+4. Scroll till you see "Config Variables", and then click on "Reveal Config Vars"
+5. Add a new variable with "SECRET_KEY" as the key, and then paste the new key you just generated into the "VALUE" field.
+6. Click the "Add" button to finish adding the variable.
 
-If you want to use virtual environments to do your work, this is the time to set them up. Follow [this tutorial](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/ "Python virtualenv installation on Windows") (omitting the Flask-related stuff) and you should be all set. NB: If you get a permissions error during the process e.g. trying to update pip, you need to run the command prompt as administrator (right-click on icon in start menu > Run as administrator).
+<!-- add this later
+	Need onboarding process for making first admin user!
 
-#### Step 2: Install Django {#win-django}
-- To install Django 2.0.3:
-	- Go to Command Prompt
-	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
-	- type `pip install django` and hit enter
-	- typing in `pip list` should show that pytz and Django have been installed.
-- To check that Django is correctly installed:
-	- type `python -m django --version` and hit enter
-	- You should see the version number of Django that you installed.
+	Need script that will load data? Maybe?? Or maybe just leave the data-fill scripts for dev users
+	-->
 
-#### Step 3: Install django_jinja {#win-django-j}
-- To install django_jinja, the django app we use to make Jinja2 templating work:
-	- Go to Command Prompt
-	- (optional) type in `workon project_name` and hit enter to start your virtual environment, if needed
-	- type `pip install django_jinja` and hit enter
-	- typing in `pip list` should show that django_jinja, Jinja2 and MarkupSafe have been installed.
+The fastest way to get `fanarchive` running locally is to install Python 3.6, clone the repo to a local directory, and use pip to install all needed dependencies.
 
-#### Step 4: cloning the fanarchive repo {#win-git}
 
-This step assumes you already have git installed, and have a github account set up with SSH or HTTPS authentication, *and* have all of that working with your favorite git client. 
+### Local Install
 
-##### With the Command Prompt
+#### Install Python
+First, install Python 3.6 by following the appropriate tutorial from the Hitchhiker's Guide to Python's [install page](http://docs.python-guide.org/en/latest/starting/installation/). If you have a package manager (e.g. Brew, Chocolatey) or have an IDE installed (e.g. one of the many versions of Visual Studio), or have already previously installed this version of Python, you may be able to skip this step.
 
-- Go to Command Prompt
-- Type `cd C:\CodingDirectoryPath` to change to the directory you usually put coding projects in. Which can be whatever you like, e.g `C:\Users\username\coding`, `C:\projects` or `C:\Users\username\Documents`. 
-- Clone the repository:
-	- for SSH, type `git clone git@github.com:quivop/fanarchive.git fanarchive` and hit enter.
-	- for HTTPS, type `git clone https://github.com/quivop/fanarchive.git fanarchive` and hit enter.
-	- Note that you can change `fanarchive` to whatever folder name you want.
+For anyone trying to install the archive on a [pythonanywhere](https://pythonanywhere.com) account, you can skip right to cloning the archive to your local account with Git.
 
-##### With other GUI clients
+##### How to check if Python is properly installed
 
-TBD
+To check if Python is installed properly, and has been added to your `PATH`:
 
-#### Step 5: Spin up the archive {#win-spin}
+1. open Command Prompt (search for 'cmd' or 'command prompt' in the Start menu)
+1. type in `python` and hit enter
+1. python should tell you its version and offer you an interpreter prompt.
+
+##### Optional: Setting up a virtual environment
+
+If you want to use virtual environments to make it easier to work on this project, this is the time to set them up. 
+
+If you're on **Windows**, follow [this tutorial](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/ "Python virtualenv installation on Windows"), omitting the Flask-related stuff, and you should be all set. NB: If you get a permissions error during the process e.g. trying to update pip, you need to run the command prompt as administrator (right-click on icon in start menu > Run as administrator).
+
+If you're on **Mac** or **Linux**, you'll want to open up a Terminal/Bash prompt and do something like:
+
+`$ pip install virtualenvwrapper`
+
+If you get permissions errors trying that, then do:
+
+`$ sudo pip install virtualenvwrapper`
+
+Once `virtualenvwrapper` is installed, running `workon` will give you an empty list of virtual environments (because you haven't made any yet). To make a new environment, run:
+
+`$ mkvirtualenv env-name`
+
+And a new environment, `env-name` will be created and activated. To exit the environment, type `deactivate` and hit enter. To open the environment again, type `workon env-name` and hit enter. 
+
+To learn more about the `virtualenvwrapper` package, check out [the docs for it here](https://virtualenvwrapper.readthedocs.io/en/latest/index.html).
+
+
+#### Install Git
+
+First, you'll likely want to [set up an account at GitHub](https://help.github.com/articles/signing-up-for-a-new-github-account "Github tutorial for signing up for a new github account") if you don't already have one.
+
+Next, if you don't already have Git installed, check out the Github tutorial for [Setting up Git](https://help.github.com/articles/set-up-git/) and follow along with the instructions for your platform. 
+
+**Important Note:** If you want to be able to contribute to `fanarchive`, make sure that your commit email address is one that you are comfortable having out on the internet. Note that you can use your [Github-provieded `no-reply` email address](https://help.github.com/articles/about-commit-email-addresses) as your commit email address.
+
+Once you have Git installed, and your Git client of choice also downloaded (e.g. the [official Github client](), [Sourcetree](), etc), you'll want to sort out authentication. If this is your first time working with Git/Github, it is *HIGHLY* recommended to set up Git to [use SSH authentication](https://help.github.com/articles/connecting-to-github-with-ssh/); it's fiddly and a bit of a daunting process, but it's a lot easier to scrub out old settings or switch to a new Github account while using SSH.
+
+
+#### Clone fanarchive repo
+
+If you're using a GUI Git client, you'll want to pull up their instructions for cloning repositories here. The `fanarchive` repo urls are below:
+
+| Protocol   | URL                                        |
+| ---------- | -------                                    |
+| **SSH**    | `git@github.com:quivop/fanarchive.git`     |
+| **HTTPS**  | `https://github.com/quivop/fanarchive.git` |
+
+To clone the repo using Git on the command line:
+
+1. Open Command Prompt, Terminal or Bash.
+2. (optional) enter `workon project_name` to start your virtual environment, if needed
+3. To clone the project into, say, your home directory:
+	1. Type `cd your\home\directory\path` and hit enter.  
+	On Mac/Linux, that would be something like `cd ~/`.  
+	On Windows, it would be something like `cd C:\Users\your_username\`
+	2. Type `git clone <repo url>` and hit enter.   
+
+By default, this will pull a copy of all files in the `fanarchive` repo to your local machine under `home_directory\fanarchive`.
+
+
+#### Install fanarchive dependencies
+
+To install the extra python packages needed to run `fanarchive`:
+
+1. (Optional) Start your virtual environment with `workon project_name` if you haven't already.
+2. In a command prompt (or bash prompt, or Terminal window), change to the directory you cloned the `fanarchive` repo into. E.g. `~\fanarchive`, `~\projects\fanarchive`, or whatever directory you used above.
+2. Type `pip install -r dev-requirements.txt` and hit enter.
+
+#### Edit environment variables
+
+1. Open the directory you cloned the `fanarchive` repo into. 
+2. Open the file named `.sample_env` in your preferred text editor or IDE
+3. Edit the file according to the comments in it, and save it as `.env`
+
+Now, when you run Django locally using `runserver`, or run Heroku locally using the Heroku CLI, your test server will automatically look in the `.env` file for certain important environment variables. All `.env` files are ignored by git in this project, so any variables you set there will not be pushed to the repo.
+
+#### Take the archive for a spin
 
 If you've got everything installed properly, you should be able to spin up the site using Django's test server, like so:
 
-- Go to Command Prompt
-- Change to the directory you cloned the fanarchive repository into. E.g. if you cloned the repo to the default `Documents` folder for your username, with the default `fanarchive` folder name, you would do something like: `cd C:\Users\username\Documents\fanarchive`.
-- Type: `cd archive` and hit enter.
-- Type: `python manage.py runserver` and hit enter. 
-- The Django test server should end by saying something like:
-```	
-Django version 2.0.3, using settings 'archive.settings'
-Starting development server at http://127.0.0.1:8000/
-Quit the server with CONTROL-C. 
-```
-- You can now navigate to [http://127.0.0.1:8000/](http://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
+1. Open Command Prompt, Bash or Terminal
+1. Change to the directory you cloned the fanarchive repository into. 
+	Examples: 
+	- Mac/Linux: `cd ~\fanarchive`
+	- Windows: `cd C:\Users\your_username\fanarchive`
+1. Type `python manage.py runserver` and hit enter. 
+1. The Django test server should end up saying something like:
+
+	```
+	Django version 2.0.3, using settings 'archive.settings'
+	Starting development server at http://127.0.0.1:8000/
+	Quit the server with CONTROL-C. 
+	```
+
+1. You can now navigate to [http://127.0.0.1:8000/](http://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
 
 Before you do any testing or make changes to the archive software, you will likely want to make sure your local db is set up properly. To do that, simply:
 
@@ -97,10 +151,11 @@ Before you do any testing or make changes to the archive software, you will like
 - `python manage.py migrate` and hit enter. This will run all stored db migrations in `$project_root\archive\fanarchive\migrations\`, as well as elsewhere in the project.
 - `python manage.py loaddata <fixture_name>`, where `<fixture_name>` will be the current path to the current load of test data, which is currently stored in `$project_root\archive\fanarchive\fixtures\`.
 
-### Mac {#mac}
 
-TBD
+<!-- ## Further reading
 
-### Linux {#linux}
+Want to know where the archive templates are, or where to put css/js files? Head to the static files section on the [contributor FAQ]().
 
-TBD
+Want to know how to load data fixtures, run db migrations, or run tests? Head to the Django command cheatsheet section on the [contributor FAQ]().
+
+ -->
