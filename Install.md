@@ -54,9 +54,11 @@ To check if Python is installed properly, and has been added to your `PATH`:
 
 If you want to use virtual environments to make it easier to work on this project, this is the time to set them up. 
 
-If you're on **Windows**, follow [this tutorial](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/ "Python virtualenv installation on Windows"), omitting the Flask-related stuff, and you should be all set. NB: If you get a permissions error during the process e.g. trying to update pip, you need to run the command prompt as administrator (right-click on icon in start menu > Run as administrator).
+If you're on **Windows**, follow [this tutorial](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/ "Python virtualenv installation on Windows"), omitting the Flask-related stuff, and you should be all set. 
 
-If you're on **Mac** or **Linux**, you'll want to open up a Terminal/Bash prompt and do something like:
+**NOTE:** If you get a permissions error during the process e.g. trying to update pip, you need to run the command prompt as administrator (right-click on icon in start menu > Run as administrator).
+
+If you're on **Mac** or **Linux**, you'll want to open up a Terminal/Bash prompt and do:
 
 `$ pip install virtualenvwrapper`
 
