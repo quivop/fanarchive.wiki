@@ -14,7 +14,7 @@
 
 The fastest way to get `fanarchive` running is to deploy it to Heroku. To do that, click this neat little button:
 
-[button TBA!!](button.com)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/quivop/fanarchive)
 
 And either login to heroku so that it can spin up an app for you, or make a new heroku account. Once heroku has built the app and started it up for you, you should be able to navigate to <https://your-app-name.herokuapp.com/> and see the archive's index page pop up.
 
