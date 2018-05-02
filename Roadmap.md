@@ -14,7 +14,7 @@ NB The roadmap planning document can be found [on gdocs][gdocs-url]. Comments ar
 ### 0.1 release
 
   - One admin-user. Can post & edit works, change password, and change basic site settings.
-  - See [specs](https://github.com/quivop/fanarchive/wiki/Detailed-specs%7CDetailed) or the 0.1 label in the issue tracker.
+  - See [detailed specs](wiki/Detailed_specs) or the 0.1 label in the issue tracker.
 
 ### 0.2 release
 
