@@ -5,7 +5,7 @@ NB The roadmap planning document can be found [https://docs.google.com/document/
 == Roadmap ==
 === 0.1 ===
 * One admin-user. Can post & edit works, change password, and change basic site settings. 
-* See [https://github.com/quivop/fanarchive/wiki/Detailed-specs| Detailed specs] or the 0.1 label in the issue tracker.
+* See [https://github.com/quivop/fanarchive/wiki/Detailed-specs|Detailed specs] or the 0.1 label in the issue tracker.
 
 === 0.2 ===
 Introduces multiple user accounts; user management tools; internationalization; chaptering of works.
