@@ -142,7 +142,7 @@ If you've got everything installed properly, you should be able to spin up the s
 	Quit the server with CONTROL-C. 
 	```
 
-1. You can now navigate to [http://127.0.0.1:8000/](http://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
+1. You can now navigate to [https://127.0.0.1:8000/](https://127.0.0.1:8000/). You should see whatever default page `fanarchive` is currently set up to use.
 
 Before you do any testing or make changes to the archive software, you will likely want to make sure your local db is set up properly. To do that, simply:
 
