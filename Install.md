@@ -8,7 +8,7 @@
 	3. [Clone `fanarchive` repo](#clone-fanarchive-repo)
 	4. [Install `fanarchive` dependencies](#install-fanarchive-dependencies)
 	5. [Edit environment variables](#edit-environment-variables)
-	8. [Take the archive for a spin with `runserver`](#take-the-archive-for-a-spin)
+	8. [Take the archive for a spin](#take-the-archive-for-a-spin)
 
 ### Heroku Install
 
@@ -114,7 +114,7 @@ To install the extra python packages needed to run `fanarchive`:
 
 1. (Optional) Start your virtual environment with `workon project_name` if you haven't already.
 2. In a command prompt (or bash prompt, or Terminal window), change to the directory you cloned the `fanarchive` repo into. E.g. `~\fanarchive`, `~\projects\fanarchive`, or whatever directory you used above.
-2. Type `pip install -r dev-requirements.txt` and hit enter.
+2. Type `pip install -r requirements.txt` and hit enter.
 
 #### Edit environment variables
 
@@ -122,7 +122,7 @@ To install the extra python packages needed to run `fanarchive`:
 2. Open the file named `.sample_env` in your preferred text editor or IDE
 3. Edit the file according to the comments in it, and save it as `.env`
 
-Now, when you run Django locally using `runserver`, or run Heroku locally using the Heroku CLI, your test server will automatically look in the `.env` file for certain important environment variables. All `.env` files are ignored by git in this project, so any variables you set there will not be pushed to the repo.
+Now, when you run Django locally using `runsslserver`, your test server will automatically look in the `.env` file for certain important environment variables. All `.env` files are ignored by git in this project, so any variables you set there will not be pushed to the repo.
 
 #### Take the archive for a spin
 
@@ -133,12 +133,12 @@ If you've got everything installed properly, you should be able to spin up the s
 	Examples: 
 	- Mac/Linux: `cd ~\fanarchive`
 	- Windows: `cd C:\Users\your_username\fanarchive`
-1. Type `python manage.py runserver` and hit enter. 
+1. Type `python manage.py runsslserver` and hit enter.
 1. The Django test server should end up saying something like:
 
 	```
-	Django version 2.0.3, using settings 'archive.settings'
-	Starting development server at http://127.0.0.1:8000/
+	Django version 2.1.0, using settings 'archive.settings'
+	Starting development server at https://127.0.0.1:8000/
 	Quit the server with CONTROL-C. 
 	```
 
